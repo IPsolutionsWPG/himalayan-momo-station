@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Homepage — the only page live as of 2026-12-08. -->
+  <!-- When the per-service landing pages (see seo-landing-page-plan.md)
+       are built, add one <url> each for /dine-in, /takeout, /catering
+       and /wholesale, then re-submit in Search Console. -->
+  <url>
+    <loc>https://himalayan-momo-station.vercel.app/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
